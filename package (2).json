@@ -1,0 +1,18 @@
+{
+  "name": "fullastack",
+  "version": "1.0.0",
+  "description": "basics fullstack app",
+  "keywords": [
+    "node"
+  ],
+  "license": "ISC",
+  "author": "ravi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+   "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
